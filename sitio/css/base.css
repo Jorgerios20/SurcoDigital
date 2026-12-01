@@ -217,6 +217,16 @@ h3 { font-size: var(--t-texto); font-weight: 600; line-height: 1.3; }
 }
 .proyecto__enlace:hover { gap: 16px; color: var(--surco-noche); }
 .proyecto__vistas + .proyecto__enlace { margin-top: 12px; }
+/* Proyecto sin sitio público todavía: etiqueta en lugar del enlace */
+.proyecto__estado {
+  margin-top: 24px; display: inline-flex; align-items: center; gap: 10px; min-height: 44px;
+  font-weight: 700; color: var(--surco-bosque);
+}
+.proyecto__estado::before {
+  content: ""; width: 10px; height: 10px; background: var(--surco-brote);
+  transform: skewX(var(--inclinacion));
+}
+.proyecto__vistas + .proyecto__estado { margin-top: 12px; }
 
 /* La pantalla grande. Dos formas:
    - navegador: ventana cuadrada con barra, para páginas web

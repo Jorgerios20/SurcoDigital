@@ -105,7 +105,9 @@
           ? el('a', { class: 'proyecto__enlace', href: p.url, target: '_blank', rel: 'noopener' },
               el('span', { text: p.dominio || 'Ver sitio' }),
               el('span', { 'aria-hidden': 'true', text: '↗' }))
-          : null;
+          : p.estado
+            ? el('p', { class: 'proyecto__estado', text: p.estado })
+            : null;
 
         return el('li', { class: 'proyecto', id: 'proyecto-' + p.id, 'data-revela': '' },
           el('div', { class: 'proyecto__texto' },

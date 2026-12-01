@@ -121,8 +121,8 @@
       "Punto de venta",
       "ERP e inventario"
     ],
-    "url": "https://www.suplementosive.com",
-    "dominio": "www.suplementosive.com",
+    "url": null,
+    "dominio": null,
     "vistas": [
       {
         "nombre": "Tienda en línea",
@@ -146,6 +146,7 @@
           "alt": "El catálogo del ERP de IVE en un celular"
         }
       }
-    ]
+    ],
+    "estado": "En desarrollo"
   }
 ]
