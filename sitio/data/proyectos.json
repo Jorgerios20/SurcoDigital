@@ -109,5 +109,42 @@
         }
       }
     ]
+  },
+  {
+    "id": "ive",
+    "nombre": "IVE Coacalco",
+    "giro": "Tienda de suplementos · Coacalco, Estado de México",
+    "resumen": "Tienda en línea con carrito que manda el pedido por WhatsApp, conectada a su ERP: precios, ofertas y existencias salen del mismo sistema con el que venden en mostrador.",
+    "hicimos": [
+      "Tienda en línea",
+      "Punto de venta",
+      "ERP e inventario"
+    ],
+    "url": "https://www.suplementosive.com",
+    "dominio": "www.suplementosive.com",
+    "vistas": [
+      {
+        "nombre": "Tienda en línea",
+        "barra": "www.suplementosive.com",
+        "img": "img/proyectos/ive/web.webp",
+        "alt": "Tienda en línea de IVE Coacalco: «Tu suplemento, listo en 15 min» con el logo del dragón",
+        "equipo": "navegador",
+        "celular": {
+          "img": "img/proyectos/ive/web-cel.webp",
+          "alt": "La tienda de IVE Coacalco en un celular"
+        }
+      },
+      {
+        "nombre": "Artículos",
+        "barra": "ERP · Artículos",
+        "img": "img/proyectos/ive/erp-articulos.webp",
+        "alt": "Catálogo de artículos del ERP de IVE, con su logo y colores, y la foto de cada producto",
+        "equipo": "computadora",
+        "celular": {
+          "img": "img/proyectos/ive/erp-articulos-cel.webp",
+          "alt": "El catálogo del ERP de IVE en un celular"
+        }
+      }
+    ]
   }
 ]
